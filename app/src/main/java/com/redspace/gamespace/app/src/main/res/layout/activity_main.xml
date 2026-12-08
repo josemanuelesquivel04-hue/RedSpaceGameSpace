@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#080A10"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="REDSPACE // GAME OVERLAY"
+            android:textColor="#FF2A55"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. AI Assistant (Gemini API)"
+            android:textColor="#00E5FF"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtApiKey"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Pega tu Gemini API Key"
+            android:inputType="textPassword"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8892B0" />
+
+        <EditText
+            android:id="@+id/edtModelName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Modelo (ej. gemini-2.5-flash)"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8892B0"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2. Mira Personalizada Flotante"
+            android:textColor="#00E5FF"
+            android:textStyle="bold" />
+
+        <CheckBox
+            android:id="@+id/chkCrosshair"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Activar mira flotante"
+            android:textColor="#FFFFFF" />
+
+        <SeekBar
+            android:id="@+id/seekCrosshairSize"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="80" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+            <Button
+                android:id="@+id/btnColorGreen"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Verde" />
+            <Button
+                android:id="@+id/btnColorCyan"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Cian" />
+            <Button
+                android:id="@+id/btnColorRed"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Rojo" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3. Bloqueo de Bordes (Anti-toques)"
+            android:textColor="#00E5FF"
+            android:textStyle="bold" />
+
+        <CheckBox
+            android:id="@+id/chkEdgeGuard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Activar protección en bordes"
+            android:textColor="#FFFFFF" />
+
+        <SeekBar
+            android:id="@+id/seekEdgeWidth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="120"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4. Anillo Guía de Joystick (Arrastrable en juego)"
+            android:textColor="#00E5FF"
+            android:textStyle="bold" />
+
+        <CheckBox
+            android:id="@+id/chkJoyRing"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mostrar anillo guía de joystick"
+            android:textColor="#FFFFFF" />
+
+        <SeekBar
+            android:id="@+id/seekJoySize"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="340"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:id="@+id/btnSaveConfig"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar Cambios"
+            android:backgroundTint="#1E2436"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnGrantCapture"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activar Captura para AI Assistant"
+            android:backgroundTint="#00B8D4"
+            android:textColor="#000000"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnStartOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="INICIAR OVERLAY SOBRE JUEGOS"
+            android:backgroundTint="#FF2A55"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnStopOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Detener Overlay"
+            android:layout_marginTop="6dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lanzar Juego Instalado:"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="14dp" />
+
+        <Spinner
+            android:id="@+id/spinnerApps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#171B28"
+            android:layout_marginTop="6dp" />
+
+        <Button
+            android:id="@+id/btnLaunchGame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ABRIR JUEGO"
+            android:backgroundTint="#00FF88"
+            android:textColor="#000000"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp" />
+
+    </LinearLayout>
+</ScrollView>
